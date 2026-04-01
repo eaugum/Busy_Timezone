@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Built workflow bundle (generate locally or attach to GitHub Releases)
+*.alfredworkflow
+
+# Editor / OS noise
+Thumbs.db
+*~
+*.swp
+*.swo
+
+# Optional local tooling
+.idea/
+.vscode/
